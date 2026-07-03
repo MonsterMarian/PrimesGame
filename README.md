@@ -1,8 +1,6 @@
 # Primes_Game
 
-An interactive web-based visualizer for Prime Walks, implemented with a high-contrast Neo-Brutalist design system.
-
-The application computes mathematical paths in real-time using a prime number sieve, rendering coordinate paths on a 2D canvas with customizable gradients, zoom/pan navigation, animation controls, and image export capabilities.
+An interactive web-based visualizer for Prime Walks. It computes paths using a prime number sieve, rendering them on a 2D canvas with customizable gradients, zoom/pan, animations, and image export.
 
 ---
 
