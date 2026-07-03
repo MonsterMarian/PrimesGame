@@ -10,9 +10,9 @@ The application computes mathematical paths in real-time using a prime number si
 
 | | |
 | :---: | :---: |
-| ![Walk 1](Snímek%20obrazovky%202026-07-03%20210106.png) | ![Walk 2](Snímek%20obrazovky%202026-07-03%20210131.png) |
-| ![Walk 3](Snímek%20obrazovky%202026-07-03%20210141.png) | ![Walk 4](Snímek%20obrazovky%202026-07-03%20211733.png) |
-| ![Walk 5](Snímek%20obrazovky%202026-07-03%20212207.png) | |
+| ![Walk 1](gallery/hsv_loop.png) | ![Walk 2](gallery/cyberpunk.png) |
+| ![Walk 3](gallery/electric.png) | ![Walk 4](gallery/inferno.png) |
+| ![Walk 5](gallery/magma.png) | |
 
 ---
 
